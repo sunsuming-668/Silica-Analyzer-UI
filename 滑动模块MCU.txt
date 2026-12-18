@@ -1,0 +1,37 @@
+--MCU中背光滑动和温度滑动
+/*!                                                                              
+*  \brief  滑动条控件通知                                                       
+*  \details  当滑动条改变(或调用GetControlValue)时，执行此函数                  
+*  \param screen_id 画面ID                                                      
+*  \param control_id 控件ID                                                     
+*  \param value 值                                                              
+*/                                                                              
+void NotifySlider(uint16 screen_id, uint16 control_id, uint32 value)             
+{                                                             
+    uchar back[1] = {0};
+    if(screen_id==10&&control_id==8)                                                  //滑块控制
+    {            
+        if(value<100||value>0)                                                       
+        {                                                                            
+            SetProgressValue(10,7,value);                                             //更新进度条数值
+            SetTextInt32(10,4,value,0,1); 
+            sprintf(back,"%c",(255-value*2));                                        //设置背光亮度 背光值范围 0~255，0最亮，255最暗
+            SetBackLight(back[0]);
+        }
+    }
+  }
+-----------------------------------------------------------------------
+
+--LUA中对应的滑动模块设置
+
+if screen == Slider_screendid then
+		if control == 2 then
+			set_value(screen,3,value)
+			set_backlight(value)
+		end
+		if control == 5 then
+			set_value(screen,6,value)
+		end
+	end
+end
+

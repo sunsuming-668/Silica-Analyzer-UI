@@ -1,0 +1,129 @@
+<Resource>
+    <pages>
+        <page name="开机动画" id="0" />
+        <page name="操作动画" id="1" />
+        <page name="主界面1" id="2" />
+        <page name="主界面2" id="3" />
+        <page name="设置页面" id="4" />
+        <page name="维护" id="5" />
+        <page name="身份信息询问" id="6" />
+        <page name="身份信息错误" id="7" />
+        <page name="设置成功" id="8" />
+        <page name="设置错误" id="9" />
+        <page name="安全设置" id="10" />
+        <page name="显示设置" id="11" />
+        <page name="仪器信息" id="12" />
+        <page name="输入设置" id="13" />
+        <page name="输入设置1" id="14" />
+        <page name="输入设置2" id="15" />
+        <page name="输入设置3" id="16" />
+        <page name="输入设置4" id="17" />
+        <page name="系统设置" id="18" />
+        <page name="历史数据" id="19" />
+        <page name="临时数据" id="20" />
+        <page name="时间设置" id="21" />
+        <page name="密码重置" id="22" />
+        <page name="密码重置成功" id="23" />
+        <page name="密码重置失败" id="24" />
+        <page name="导出页面" id="25" />
+        <page name="初始化询问" id="26" />
+        <page name="输出设置1" id="27" />
+        <page name="输出设置2" id="28" />
+        <page name="输出设置3" id="29" />
+        <page name="输出设置4" id="30" />
+        <page name="输出设置5" id="31" />
+        <page name="输出设置6" id="32" />
+        <page name="报警设置" id="33" />
+        <page name="报警设置2" id="34" />
+        <page name="时间继电器" id="35" />
+        <page name="数据校准" id="36" />
+        <page name="数据校准2" id="37" />
+        <page name="参数校准" id="38" />
+        <page name="参数校准2" id="39" />
+        <page name="参数校准3" id="40" />
+        <page name="参数校准4" id="41" />
+        <page name="温度校准" id="42" />
+        <page name="温度校准2" id="43" />
+        <page name="电流校准" id="44" />
+        <page name="电流校准1" id="45" />
+        <page name="电流校准2" id="46" />
+        <page name="电流校准3" id="47" />
+        <page name="电流校准4" id="48" />
+        <page name="电流校准5" id="49" />
+        <page name="电流校准6" id="50" />
+        <page name="电流校准7" id="51" />
+        <page name="电流校准8" id="52" />
+        <page name="电极校验码" id="53" />
+        <page name="pH设置" id="54" />
+        <page name="其他设置" id="55" />
+        <page name="温度状态" id="56" />
+        <page name="手动调节电流" id="57" />
+        <page name="加热继电器" id="58" />
+        <page name="通讯" id="59" />
+        <page name="电磁阀" id="60" />
+        <page name="继电器" id="61" />
+        <page name="电流" id="62" />
+        <page name="温度压力" id="63" />
+        <page name="输入电流液位" id="64" />
+        <page name="工作电流状态检测" id="65" />
+        <page name="选择阀步进" id="66" />
+        <page name="pwm电机" id="67" />
+        <page name="哈希步进" id="68" />
+        <page name="时序设置" id="69" />
+    </pages>
+    <images>
+        <image id="0" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\boot-spinner.gif" effect_width="800" effect_height="480" />
+        <image id="1" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\空白.png" effect_width="800" effect_height="480" />
+        <image id="2" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\主屏1.png" effect_width="800" effect_height="480" />
+        <image id="3" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\设置2.0.png" effect_width="800" effect_height="480" />
+        <image id="4" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\维护_ph.png" effect_width="800" effect_height="480" />
+        <image id="5" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\身份询问.png" effect_width="800" effect_height="480" />
+        <image id="6" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\设置失败.png" effect_width="800" effect_height="480" />
+        <image id="7" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\密码重置成功.png" effect_width="800" effect_height="480" />
+        <image id="8" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\安全设置.png" effect_width="800" effect_height="480" />
+        <image id="9" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\显示设置on.png" effect_width="800" effect_height="480" />
+        <image id="10" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\确定.png" effect_width="102" effect_height="55" />
+        <image id="11" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\确定.png" effect_width="102" effect_height="56" />
+        <image id="12" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\确定.png" effect_width="103" effect_height="55" />
+        <image id="13" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\确定.png" effect_width="102" effect_height="53" />
+        <image id="14" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\确定.png" effect_width="103" effect_height="54" />
+        <image id="15" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\display-volume-switch-off.png" effect_width="203" effect_height="58" />
+        <image id="16" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\display-volume-switch-on.png" effect_width="203" effect_height="58" />
+        <image id="17" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\仪器信息.png" effect_width="800" effect_height="480" />
+        <image id="18" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\输入设置1.png" effect_width="800" effect_height="480" />
+        <image id="19" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\电极常数（无校验码）.png" effect_width="800" effect_height="480" />
+        <image id="20" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\系统初始化.png" effect_width="800" effect_height="480" />
+        <image id="21" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\历史数据1.2.png" effect_width="800" effect_height="480" />
+        <image id="22" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\时间设置.png" effect_width="800" effect_height="480" />
+        <image id="23" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\密码重置设置.png" effect_width="800" effect_height="480" />
+        <image id="24" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\恢复出厂设置询问.png" effect_width="800" effect_height="480" />
+        <image id="25" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\Images\输出设置1.jpeg" effect_width="800" effect_height="480" />
+        <image id="26" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\output-switch-off.png" effect_width="198" effect_height="58" />
+        <image id="27" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\output-switch-on.png" effect_width="198" effect_height="58" />
+        <image id="28" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\Images\输出设置2.jpeg" effect_width="800" effect_height="480" />
+        <image id="29" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\Images\输出设置3.jpeg" effect_width="800" effect_height="480" />
+        <image id="30" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\Images\输出设置4.jpeg" effect_width="800" effect_height="480" />
+        <image id="31" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\Images\输出设置5.jpeg" effect_width="800" effect_height="480" />
+        <image id="32" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\Images\输出设置6.jpeg" effect_width="800" effect_height="480" />
+        <image id="33" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\报警页面off.png" effect_width="800" effect_height="480" />
+        <image id="34" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\alarm-switch-left-off.png" effect_width="200" effect_height="57" />
+        <image id="35" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\alarm-switch-left-on.png" effect_width="200" effect_height="57" />
+        <image id="36" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\alarm-switch-right-off.png" effect_width="200" effect_height="57" />
+        <image id="37" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\时间继电器off.png" effect_width="800" effect_height="480" />
+        <image id="38" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\timer-relay-switch-off.png" effect_width="200" effect_height="57" />
+        <image id="39" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\数据校准1.2.png" effect_width="800" effect_height="480" />
+        <image id="40" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\参数校准1.1.png" effect_width="800" effect_height="480" />
+        <image id="41" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\温度设置1.1.png" effect_width="800" effect_height="480" />
+        <image id="42" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\Images\电流校准.png" effect_width="800" effect_height="480" />
+        <image id="43" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\电流设置.png" effect_width="800" effect_height="480" />
+        <image id="44" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\电极校验.png" effect_width="800" effect_height="480" />
+        <image id="45" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\电极常数.png" effect_width="800" effect_height="480" />
+        <image id="46" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\其他设置_ph.png" effect_width="800" effect_height="480" />
+        <image id="47" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\按钮.png" effect_width="70" effect_height="54" />
+        <image id="48" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\确定.png" effect_width="70" effect_height="54" />
+        <image id="49" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\温度状态.png" effect_width="800" effect_height="480" />
+        <image id="50" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\时序返回.png" effect_width="62" effect_height="62" />
+        <image id="51" url="d:\embedded_work_space\lemon\software\ui_project\硅表测试版本 ui 2026.12.18\硅表测试版本_ui 26.12.18\ui 硅表\images\确定.png" effect_width="100" effect_height="48" />
+    </images>
+    <waves />
+</Resource>
