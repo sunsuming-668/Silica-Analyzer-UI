@@ -201,7 +201,7 @@ local status_controls = {
     [20] = {initial = {4}},
     [55] = {on = {27}, off = {50}},
     [57] = {on = {42, 44, 46, 48}, off = {43, 45, 47, 49}},
-    [58] = {on = {42}, off = {43}},
+    [67] = {on = {42}, off = {43}},
 }
 
 local function localized(chinese, english)

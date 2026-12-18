@@ -18,6 +18,8 @@
 
 ## 版本记录
 
+- [v2026.12.18.2](https://github.com/sunsuming-668/Silica-Analyzer-UI/releases/tag/v2026.12.18.2) 保存 13 个测试画面的翻页调整。
+
 - [v2026.12.18.1](https://github.com/sunsuming-668/Silica-Analyzer-UI/releases/tag/v2026.12.18.1) 修复英文裁切并统一同类控件字号。
 - [v2026.12.18](https://github.com/sunsuming-668/Silica-Analyzer-UI/releases/tag/v2026.12.18) 是首个 GitHub 归档版本。
 - 每次发布使用新的版本号、Git 标签和工程压缩包。按版本下载时，请选择对应的 Release。

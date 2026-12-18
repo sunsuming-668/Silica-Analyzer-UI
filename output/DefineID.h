@@ -172,35 +172,35 @@
 //创建画面手动调节电流的命令索引ID
 #define  _SCREEN_手动调节电流                                                       57
 
-//创建画面加热继电器的命令索引ID
-#define  _SCREEN_加热继电器                                                        58
-
 //创建画面通讯的命令索引ID
-#define  _SCREEN_通讯                                                           59
+#define  _SCREEN_通讯                                                           58
 
 //创建画面电磁阀的命令索引ID
-#define  _SCREEN_电磁阀                                                          60
+#define  _SCREEN_电磁阀                                                          59
 
 //创建画面继电器的命令索引ID
-#define  _SCREEN_继电器                                                          61
+#define  _SCREEN_继电器                                                          60
 
 //创建画面电流的命令索引ID
-#define  _SCREEN_电流                                                           62
+#define  _SCREEN_电流                                                           61
 
 //创建画面温度压力的命令索引ID
-#define  _SCREEN_温度压力                                                         63
+#define  _SCREEN_温度压力                                                         62
 
 //创建画面输入电流液位的命令索引ID
-#define  _SCREEN_输入电流液位                                                       64
+#define  _SCREEN_输入电流液位                                                       63
 
 //创建画面工作电流状态检测的命令索引ID
-#define  _SCREEN_工作电流状态检测                                                     65
+#define  _SCREEN_工作电流状态检测                                                     64
 
 //创建画面选择阀步进的命令索引ID
-#define  _SCREEN_选择阀步进                                                        66
+#define  _SCREEN_选择阀步进                                                        65
 
 //创建画面pwm电机的命令索引ID
-#define  _SCREEN_PWM电机                                                        67
+#define  _SCREEN_PWM电机                                                        66
+
+//创建画面加热继电器的命令索引ID
+#define  _SCREEN_加热继电器                                                        67
 
 //创建画面哈希步进的命令索引ID
 #define  _SCREEN_哈希步进                                                         68
@@ -485,9 +485,9 @@
 
 #define  _RECORD_临时数据_RECORD1                                                  2
 
-#define  _BTN_临时数据_BUTTON28                                                  108
+#define  _BTN_临时数据_BUTTON3                                                    12
 
-#define  _BTN_临时数据_BUTTON29                                                  110
+#define  _BTN_临时数据_BUTTON4                                                    13
 
 #define  _BTN_时间设置_BUTTON1                                                     1
 
@@ -1398,39 +1398,6 @@
 
 #define  _TXT_DIS__手动调节电流_TEXT_DISPLAY23                                      49
 
-//画面加热继电器的背景图片
-#define  _IMG_加热继电器                                                           21
-
-#define  _BTN_加热继电器_BUTTON1                                                    1
-
-#define  _BTN_加热继电器_BUTTON4                                                   31
-
-#define  _TXT_DIS__加热继电器_TEXT_DISPLAY10                                       42
-
-#define  _BTN_加热继电器_BUTTON5                                                   32
-
-#define  _TXT_DIS__加热继电器_TEXT_DISPLAY11                                       43
-
-#define  _TXT_DIS__加热继电器_TEXT_DISPLAY3                                         6
-
-#define  _TXT_DIS__加热继电器_TEXT_DISPLAY2                                         5
-
-#define  _TXT_DIS__加热继电器_TEXT_DISPLAY1                                         2
-
-#define  _TXT_DIS__加热继电器_TEXT_DISPLAY4                                         3
-
-#define  _TXT_DIS__加热继电器_TEXT_DISPLAY5                                        17
-
-#define  _BTN_加热继电器_BUTTON2                                                    4
-
-#define  _BTN_加热继电器_BUTTON3                                                   16
-
-#define  _TXT_DIS__加热继电器_TEXT_DISPLAY6                                        18
-
-#define  _BTN_加热继电器_BUTTON6                                                    7
-
-#define  _BTN_加热继电器_BUTTON7                                                    9
-
 //画面通讯的背景图片
 #define  _IMG_通讯                                                              21
 
@@ -1945,6 +1912,39 @@
 #define  _TXT_DIS__PWM电机_TEXT_DISPLAY36                                       73
 
 #define  _TXT_DIS__PWM电机_TEXT_DISPLAY37                                       74
+
+//画面加热继电器的背景图片
+#define  _IMG_加热继电器                                                           21
+
+#define  _BTN_加热继电器_BUTTON1                                                    1
+
+#define  _BTN_加热继电器_BUTTON4                                                   31
+
+#define  _TXT_DIS__加热继电器_TEXT_DISPLAY10                                       42
+
+#define  _BTN_加热继电器_BUTTON5                                                   32
+
+#define  _TXT_DIS__加热继电器_TEXT_DISPLAY11                                       43
+
+#define  _TXT_DIS__加热继电器_TEXT_DISPLAY3                                         6
+
+#define  _TXT_DIS__加热继电器_TEXT_DISPLAY2                                         5
+
+#define  _TXT_DIS__加热继电器_TEXT_DISPLAY1                                         2
+
+#define  _TXT_DIS__加热继电器_TEXT_DISPLAY4                                         3
+
+#define  _TXT_DIS__加热继电器_TEXT_DISPLAY5                                        17
+
+#define  _BTN_加热继电器_BUTTON2                                                    4
+
+#define  _BTN_加热继电器_BUTTON3                                                   16
+
+#define  _TXT_DIS__加热继电器_TEXT_DISPLAY6                                        18
+
+#define  _BTN_加热继电器_BUTTON6                                                    7
+
+#define  _BTN_加热继电器_BUTTON7                                                    9
 
 //画面哈希步进的背景图片
 #define  _IMG_哈希步进                                                            21
